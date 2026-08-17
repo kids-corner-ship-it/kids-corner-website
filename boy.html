@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boys Collection | Kids Corner</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .products {
+      padding: 70px 7%;
+      background: #fffdfb;
+    }
+
+    .products-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .products-title h1 {
+      font-family: "Baloo 2";
+      font-size: 55px;
+      color: #08a7b5;
+    }
+
+    .product-grid {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .product {
+      background: white;
+      padding: 15px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .product h3 {
+      font-family: "Baloo 2";
+      font-size: 26px;
+      color: #d62968;
+      margin: 10px 0;
+    }
+
+    .product p {
+      font-weight: 600;
+      color: #555;
+    }
+
+    .order-btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: #08a7b5;
+      color: white;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 35px auto 0;
+      padding: 12px 22px;
+      background: #d62968;
+      color: white;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 800px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .products-title h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <a class="brand" href="index.html">
+      <img src="logo.png" alt="Kids Corner Logo">
+      <span>Kids Corner</span>
+    </a>
+  </header>
+
+  <main class="products">
+
+    <div class="products-title">
+      <p class="eyebrow">Kids Corner</p>
+      <h1>👦 Boys Collection</h1>
+      <p>Our latest boys clothing collection</p>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product">
+        <img src="boy/boy1.jpeg" alt="Boys Dress 1">
+        <h3>Boys Dress 1</h3>
+        <p>Price: Rs. 950</p>
+        <a class="order-btn" href="https://wa.me/923100986002?text=I%20want%20to%20order%20Boys%20Dress%201." target="_blank">Order on WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <img src="boy/boy2.jpeg" alt="Boys Dress 2">
+        <h3>Boys Dress 2</h3>
+        <p>Price: Rs. 950</p>
+        <a class="order-btn" href="https://wa.me/923100986002?text=I%20want%20to%20order%20Boys%20Dress%202." target="_blank">Order on WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <img src="boy/boy3.jpeg" alt="Boys Dress 3">
+        <h3>Boys Dress 3</h3>
+        <p>Price: Rs. 950</p>
+        <a class="order-btn" href="https://wa.me/923100986002?text=I%20want%20to%20order%20Boys%20Dress%203." target="_blank">Order on WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <img src="boy/boy4.jpeg" alt="Boys Dress 4">
+        <h3>Boys Dress 4</h3>
+        <p>Price: Rs. 950</p>
+        <a class="order-btn" href="https://wa.me/923100986002?text=I%20want%20to%20order%20Boys%20Dress%204." target="_blank">Order on WhatsApp</a>
+      </div>
+
+      <div class="product">
+        <img src="boy/boy5.jpeg" alt="Boys Dress 5">
+        <h3>Boys Dress 5</h3>
+        <p>Price: Rs. 950</p>
+        <a class="order-btn" href="https://wa.me/923100986002?text=I%20want%20to%20order%20Boys%20Dress%205." target="_blank">Order on WhatsApp</a>
+      </div>
+
+    </div>
+
+    <a class="back-btn" href="index.html">← Back to Home</a>
+
+  </main>
+
+</body>
+</html>
